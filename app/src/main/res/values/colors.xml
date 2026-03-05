@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="buttonColor">#3498db</color>
+    <color name="blue">#496DDB</color><!-- Example: Blue color -->
+    <color name="green">#4CAF50</color> <!-- A standard green color -->
+
+
+</resources>
